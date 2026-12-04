@@ -1,2 +1,1 @@
-# letrantanloi_0306251114
 LTUD_PYTHON
